@@ -12,7 +12,7 @@ const locations = [
   {
     id: 1,
     name: "Kalol Office, Gujarat",
-    address: "127, City Mall-1, Kalol, Gandhinagar",
+    address: "F-127, City Mall-1, Kalol, Gandhinagar",
     lng: 72.501,
     lat: 23.242,
   },

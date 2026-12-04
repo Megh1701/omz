@@ -228,7 +228,7 @@ export default function Footer() {
             </p>
             <div className="space-y-3 pt-2">
               <a
-                href="mailto:contact@overa.in"
+                href="mailto:info@overawealth.com"
                 className="group/item flex items-center gap-3 text-sm transition-all duration-300 hover:translate-x-1"
               >
                 <motion.div
@@ -238,7 +238,7 @@ export default function Footer() {
                   <Mail className="h-4 w-4 shrink-0 text-zinc-600 transition-colors duration-300 group-hover/item:text-zinc-400" />
                 </motion.div>
                 <span className="text-zinc-500 transition-colors duration-300 group-hover/item:text-white">
-                  contact@overa.in
+                  info@overawealth.com
                 </span>
               </a>
 
@@ -254,7 +254,7 @@ export default function Footer() {
             <div className="space-y-6">
               {/* Kalol HQ */}
               <a
-                href="https://maps.google.com/?q=126/127,+City+Mall-1,+Kalol,+Gandhinagar"
+                href="https://www.google.com/maps/@23.2411959,72.5019823,93a,75y,174.15h,90t/data=!3m7!1e1!3m5!1s46b6RYGaJk-OEJMU3NanIw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3D46b6RYGaJk-OEJMU3NanIw%26yaw%3D174.1478!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group/item flex items-start gap-3 transition-all duration-300 block"
@@ -271,7 +271,7 @@ export default function Footer() {
                     <span className="text-[9px] text-zinc-600 opacity-0 transition-opacity duration-300 group-hover/item:opacity-100 font-light lowercase">(map)</span>
                   </div>
                   <address className="not-italic text-sm text-zinc-500 transition-colors duration-300 group-hover/item:text-zinc-300 leading-relaxed">
-                    127, City Mall-1,
+                    , City Mall-1,
                     <br />
                     Kalol, Gandhinagar
                   </address>

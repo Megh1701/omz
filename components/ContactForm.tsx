@@ -19,8 +19,8 @@ export default function ContactForm() {
   });
 
   const contactItems = [
-    { label: "OFFICE HQ", value: "127, city mall-1, kalol, gandhinagar" },
-    { label: "EMAIL", value: "contact@overawealth.com", href: "mailto:contact@overawealth.com" },
+    { label: "OFFICE HQ", value: "F-127, city mall-1, kalol, gandhinagar" },
+    { label: "EMAIL", value: "info@overawealth.com", href: "mailto:info@overawealth.com" },
   ];
 
   const handleSubmit = (e: React.FormEvent) => {
