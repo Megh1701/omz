@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://omz.in";
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://overawealth.in";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -27,11 +27,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "OMZ — Invest Smarter. Grow Faster.",
-    template: "%s | OMZ",
+    default: "OveraWealth — Invest Smarter. Grow Faster.",
+    template: "%s | OveraWealth",
   },
   description:
-    "OMZ is your all-in-one financial platform offering insurance, loans, mutual funds, stock broking, and smart investment calculators. Trusted by thousands across India.",
+    "OveraWealth is your all-in-one financial platform offering insurance, loans, mutual funds, stock broking, and smart investment calculators. Trusted by thousands across India.",
   keywords: [
     "investment platform India",
     "mutual funds",
@@ -42,11 +42,11 @@ export const metadata: Metadata = {
     "SIP calculator",
     "EMI calculator",
     "wealth management",
-    "OMZ finance",
+    "OveraWealth finance",
   ],
-  authors: [{ name: "OMZ Financial Services" }],
-  creator: "OMZ",
-  publisher: "OMZ Financial Services Pvt. Ltd.",
+  authors: [{ name: "OveraWealth Financial Services" }],
+  creator: "OveraWealth",
+  publisher: "OveraWealth Financial Services Pvt. Ltd.",
   robots: {
     index: true,
     follow: true,
@@ -62,26 +62,26 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: BASE_URL,
-    siteName: "OMZ",
-    title: "OMZ — Invest Smarter. Grow Faster.",
+    siteName: "OveraWealth",
+    title: "OveraWealth — Invest Smarter. Grow Faster.",
     description:
-      "OMZ is your all-in-one financial platform offering insurance, loans, mutual funds, stock broking, and smart investment calculators.",
+      "OveraWealth is your all-in-one financial platform offering insurance, loans, mutual funds, stock broking, and smart investment calculators.",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "OMZ — Good things come to those who invest.",
+        alt: "OveraWealth — Good things come to those who invest.",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "OMZ — Invest Smarter. Grow Faster.",
+    title: "OveraWealth — Invest Smarter. Grow Faster.",
     description:
       "Your all-in-one financial platform for insurance, loans, mutual funds, and stock broking.",
     images: ["/og-image.png"],
-    creator: "@omzfinance",
+    creator: "@overawealth",
   },
   icons: {
     icon: "/favicon.ico",
@@ -120,9 +120,9 @@ export default function RootLayout({
               {
                 "@context": "https://schema.org",
                 "@type": "Organization",
-                name: "OMZ Financial Services",
+                name: "OveraWealth Financial Services",
                 url: BASE_URL,
-                logo: `${BASE_URL}/omzlogo.png`,
+                logo: `${BASE_URL}/overa.png`,
                 sameAs: [],
                 contactPoint: [
                   {
@@ -136,7 +136,7 @@ export default function RootLayout({
               {
                 "@context": "https://schema.org",
                 "@type": "WebSite",
-                name: "OMZ",
+                name: "OveraWealth",
                 url: BASE_URL,
                 potentialAction: {
                   "@type": "SearchAction",

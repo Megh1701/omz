@@ -5,21 +5,21 @@ import MutualFundsSection from './components/MutualFundsSection'
 export const metadata: Metadata = {
   title: "Mutual Funds",
   description:
-    "Invest in top-performing mutual funds in India through OMZ. SIP, lump-sum, ELSS, debt funds — curated for every risk appetite.",
-  keywords: ["mutual funds India", "SIP investment", "ELSS tax saving", "best mutual funds", "OMZ mutual funds"],
+    "Invest in top-performing mutual funds in India through OveraWealth. SIP, lump-sum, ELSS, debt funds — curated for every risk appetite.",
+  keywords: ["mutual funds India", "SIP investment", "ELSS tax saving", "best mutual funds", "OveraWealth mutual funds"],
   alternates: {
     canonical: "/products/mutual-funds",
   },
   openGraph: {
-    title: "Mutual Funds | OMZ",
+    title: "Mutual Funds | OveraWealth",
     description: "Start SIP or lump-sum investing in top mutual funds. Tax-saving ELSS, debt, and equity funds available.",
     url: "/products/mutual-funds",
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "OMZ Mutual Funds" }],
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "OveraWealth Mutual Funds" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mutual Funds | OMZ",
-    description: "Invest in top-rated mutual funds with OMZ. SIP starts at just ₹500.",
+    title: "Mutual Funds | OveraWealth",
+    description: "Invest in top-rated mutual funds with OveraWealth. SIP starts at just ₹500.",
   },
 };
 

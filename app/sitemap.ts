@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://omz.in";
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://overawealth.in";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

@@ -5,21 +5,21 @@ import BondsSection from './components/BondsSection'
 export const metadata: Metadata = {
   title: "Bonds & Debentures",
   description:
-    "Invest in high-yield corporate bonds, government bonds, and sovereign securities through OMZ. Diversify your portfolio with secure fixed-income options.",
-  keywords: ["government bonds India", "corporate bonds", "fixed income investments", "NCD investment", "OMZ bonds"],
+    "Invest in high-yield corporate bonds, government bonds, and sovereign securities through OveraWealth. Diversify your portfolio with secure fixed-income options.",
+  keywords: ["government bonds India", "corporate bonds", "fixed income investments", "NCD investment", "OveraWealth bonds"],
   alternates: {
     canonical: "/products/bonds",
   },
   openGraph: {
-    title: "Bonds & Debentures | OMZ",
+    title: "Bonds & Debentures | OveraWealth",
     description: "Invest in secure corporate and government bonds. Diversify your portfolio with fixed-income assets.",
     url: "/products/bonds",
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "OMZ Bonds & Debentures" }],
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "OveraWealth Bonds & Debentures" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bonds & Debentures | OMZ",
-    description: "Secure fixed-income investments and top-rated corporate bonds with OMZ.",
+    title: "Bonds & Debentures | OveraWealth",
+    description: "Secure fixed-income investments and top-rated corporate bonds with OveraWealth.",
   },
 }
 

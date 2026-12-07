@@ -1,6 +1,6 @@
 {
-  "name": "OMZ — Invest Smarter",
-  "short_name": "OMZ",
+  "name": "OveraWealth — Invest Smarter",
+  "short_name": "OveraWealth",
   "description": "Your all-in-one platform for insurance, loans, mutual funds, and stock broking.",
   "start_url": "/",
   "display": "standalone",
@@ -14,14 +14,14 @@
       "type": "image/x-icon"
     },
     {
-      "src": "/omzlogo.png",
-      "sizes": "192x192",
+      "src": "/overa.png",
+      "sizes": "1024x1024",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/omzlogo.png",
-      "sizes": "512x512",
+      "src": "/overa.png",
+      "sizes": "1024x1024",
       "type": "image/png",
       "purpose": "maskable"
     }

@@ -5,21 +5,21 @@ import ContactForm from "@/components/ContactForm"
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Get in touch with OMZ (Om Money Zone) for expert wealth management, investment planning, insurance guidance, and financial advisory services.",
-  keywords: ["contact OMZ", "Om Money Zone contact", "wealth advisor India", "financial advisory contact", "GIFT City wealth managers"],
+    "Get in touch with OveraWealth for expert wealth management, investment planning, insurance guidance, and financial advisory services.",
+  keywords: ["contact OveraWealth", "OveraWealth contact", "wealth advisor India", "financial advisory contact", "GIFT City wealth managers"],
   alternates: {
     canonical: "/contact",
   },
   openGraph: {
-    title: "Contact Us | OMZ",
-    description: "Connect with the wealth advisory team at OMZ to plan your financial journey.",
+    title: "Contact Us | OveraWealth",
+    description: "Connect with the wealth advisory team at OveraWealth to plan your financial journey.",
     url: "/contact",
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Contact OMZ" }],
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Contact OveraWealth" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Us | OMZ",
-    description: "Get in touch with OMZ for personalized wealth and investment guidance.",
+    title: "Contact Us | OveraWealth",
+    description: "Get in touch with OveraWealth for personalized wealth and investment guidance.",
   },
 }
 
