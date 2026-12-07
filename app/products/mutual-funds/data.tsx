@@ -67,7 +67,7 @@ export const mutualFundProducts: MutualFundProduct[] = [
     title: 'PMS (Portfolio Management Services)',
     description:
       'Get professionally managed, customized investment portfolios designed by expert managers to meet your specific financial goals and risk profile.',
-    src: '/mutualfunds/pmf.png',
+    src: '/mutualfunds/pms.jpg',
     features: [
       { icon: Briefcase, text: 'Personalized portfolio management' },
       { icon: LineChart, text: 'Expert-managed strategies' },

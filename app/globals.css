@@ -194,8 +194,8 @@ letter-spacing: 0.04em;
     @apply bg-background text-foreground;
   }
   html, body {
-    overflow-x: hidden;
-    max-width: 100vw;
+    overflow-x: clip;
+    max-width: 100%;
   }
   html {
     @apply font-sans;

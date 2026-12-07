@@ -70,7 +70,7 @@ export default function Navbar() {
     return (
         <nav className="sticky top-0 z-50 w-full">
             {/* Glass navbar backdrop */}
-            <div className="absolute inset-0 bg-neutral-950/85 backdrop-blur-xl">
+            <div className="absolute inset-0 bg-neutral-950/92 backdrop-blur-md md:bg-neutral-950/85 md:backdrop-blur-xl">
                 {/* Glowing bottom border */}
                 <div className="absolute bottom-0 left-0 w-full h-[1px] 
                   bg-gradient-to-r from-neutral-600/20 via-zinc-300/40 to-neutral-600/20" />

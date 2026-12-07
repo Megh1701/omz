@@ -105,9 +105,9 @@ function Odometer({
 /* ---------- MAIN SECTION ---------- */
 export default function Numbers() {
   const stats = [
-    { label: "Happy Clients", value: 3500 },
-    { label: "Asset Under Management", value: 120, suffix: "₹ Cr" },
-    { label: "Live SIP's", value: 420 },
+    { label: "Happy Clients", value: 5000 },
+    { label: "Asset Under Management", value: 150, suffix: "₹ Cr+" },
+    { label: "Live SIP's", value: 1000, suffix: "+" },
     { label: "Years of Experience", value: 18, suffix: "+" },
   ];
 

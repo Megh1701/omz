@@ -271,7 +271,7 @@ export default function Footer() {
                     <span className="text-[9px] text-zinc-600 opacity-0 transition-opacity duration-300 group-hover/item:opacity-100 font-light lowercase">(map)</span>
                   </div>
                   <address className="not-italic text-sm text-zinc-500 transition-colors duration-300 group-hover/item:text-zinc-300 leading-relaxed">
-                    , City Mall-1,
+                    F-127, City Mall-1,
                     <br />
                     Kalol, Gandhinagar
                   </address>

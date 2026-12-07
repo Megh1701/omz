@@ -1,6 +1,5 @@
 "use client"
 
-import Image from "next/image"
 import { motion } from "framer-motion"
 import { Instrument_Serif } from "next/font/google"
 
@@ -343,76 +342,6 @@ export default function AboutContent() {
             </motion.p>
           </motion.div>
         </div>
-      </section>
-
-      {/* Divider */}
-      <div className="mx-auto max-w-4xl px-4 sm:px-6"><div className="h-px bg-zinc-800/60" /></div>
-
-      {/* ═══════════════════════════ FOUNDER ═══════════════════════════ */}
-      <section className="mx-auto max-w-5xl px-4 sm:px-6 py-16 sm:py-24 lg:py-28 lg:px-8">
-        <motion.div
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-80px" }}
-          className="grid gap-10 sm:gap-16 lg:grid-cols-12 items-start"
-        >
-          {/* Photo */}
-          <motion.div variants={fadeUp} custom={0} className="lg:col-span-5">
-            <div className="relative aspect-[3/4] w-full max-w-xs sm:max-w-sm mx-auto lg:mx-0 overflow-hidden rounded-xl border border-white/5">
-              <Image
-                src="/om-patel.png"
-                alt="Om Patel — Managing Director, Overa Wealth"
-                fill
-                className="object-cover object-center grayscale"
-                sizes="(max-width: 768px) 100vw, 380px"
-                priority
-              />
-            </div>
-          </motion.div>
-
-          {/* Bio */}
-          <motion.div variants={fadeUp} custom={1} className="lg:col-span-7 lg:pt-4">
-            <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-zinc-600 mb-4 sm:mb-6">
-              Managing Director
-            </p>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-light tracking-tight text-zinc-100 mb-2">
-              Om Patel
-            </h2>
-            <p className="text-xs sm:text-sm font-light text-zinc-500 mb-6 sm:mb-10">
-              Overa Wealth Insurance Marketing LLP
-            </p>
-
-            <div className="space-y-4 sm:space-y-5 text-sm sm:text-base font-light leading-[1.8] text-zinc-400">
-              <p>
-                As the Managing Director of Overa Wealth, Om Patel is focused on
-                building the company with a strong foundation of trust,
-                transparency, and long-term relationships.
-              </p>
-              <p>
-                He is closely involved in the company&apos;s growth, business
-                strategy, and client relationships, with the aim of making
-                financial services simple and easy to understand.
-              </p>
-              <p>
-                His approach is straightforward—understand what the client needs,
-                provide the right guidance, and maintain a relationship that
-                continues beyond a single transaction.
-              </p>
-              <p>
-                At Overa Wealth, he believes that good financial decisions come
-                from proper planning, discipline, and trust.
-              </p>
-            </div>
-
-            {/* Quote */}
-            <div className="mt-8 sm:mt-12 border-l-2 border-zinc-700 pl-4 sm:pl-6">
-              <p className={`${serif.className} text-lg sm:text-xl text-zinc-300 leading-relaxed`}>
-                &ldquo;Our goal is to grow with our clients and support them at every
-                stage of their financial journey.&rdquo;
-              </p>
-            </div>
-          </motion.div>
-        </motion.div>
       </section>
     </div>
   )

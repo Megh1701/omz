@@ -5,10 +5,9 @@ import AboutContent from "./AboutContent"
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about Overa Wealth Insurance Marketing LLP — a financial services firm providing Insurance, Mutual Funds, Loans, Bonds, Fixed Deposits, and Investment Products. Founded by Om Patel.",
+    "Learn about Overa Wealth Insurance Marketing LLP — a financial services firm providing Insurance, Mutual Funds, Loans, Bonds, Fixed Deposits, and Investment Products.",
   keywords: [
     "Overa Wealth",
-    "Om Patel",
     "wealth management India",
     "insurance advisory",
     "financial services",
